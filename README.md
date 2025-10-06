@@ -1,8 +1,3 @@
-# Weather_App-LLM
-
-Absolutely! Let’s make your **Weather Forecasting App** sound **human-friendly** and easy to explain. Here’s a concise, “humanized” version:
-
----
 
 ## **Project Name:** 🌦 Weather Forecasting App
 
@@ -58,9 +53,3 @@ This app lets users check the **current weather** of any city and get a **friend
 ### **Why it’s useful:**
 
 Instead of just showing numbers, this app **tells a story about the weather** — making it easier for anyone to understand at a glance. Perfect for casual users or even as a mini-assistant in your desktop or mobile browser.
-
----
-
-If you want, I can also **write a 1-minute “project pitch” version** — the kind you could use in a presentation or interview. This would make it sound even more professional and human-friendly.
-
-Do you want me to do that?
